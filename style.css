@@ -6,10 +6,10 @@ body {
     text-align: center;
 }
 
-img {
+ img {
     width: 120px;
     height: 120px;
-    border-radius: 50%;
+    border-radius: 10%;
     border: 3px solid white;
 }
 
@@ -36,21 +36,57 @@ a {
 section {
     background-color: rgb(12, 12, 12);
     width: 60%;
-    height: 250px;
+    height: auto;
     display: flex;
     justify-content: space-around;  
     align-items: center;
     margin: 15px auto;
     border-radius: 15px;
+    
 
 }
 
 .filha {
     width: 240px;
-    height: 240px;
+    height: 255px;
     background-color: rgb(18, 83, 180);
     border: 1px solid black;
     font-family: cursive;
     border-radius: 15px;
 
+}
+.filha>*{
+    margin: auto;
+    text-align: center;
+    padding: 10px;
+}
+
+.section-cards{
+    width: 80% auto;
+    background-color: rgb(0, 77, 145);
+    display: flex;
+    flex-wrap: wrap;
+    background-color: antiquewhite;
+    justify-content: space-around;
+}
+header{
+    width: 100%;
+    background-color:rgb(255, 39, 39);
+    padding: 40px;
+    text-align: center;
+}
+.card{
+    width: 20%;
+    height: 33vh;
+    background-color: rgb(255, 39, 39);
+    color: white;
+    margin: 2%;
+    border-radius: 10px;
+}
+.card>*{
+    margin: auto;
+}
+.card img{
+    display: block;
+    margin: auto;
 }
